@@ -1774,7 +1774,7 @@
     "interestAmount": 3000,
     "type": "weekly",
     "notes": "",
-    "received": 8000,
+    "received": 10000,
     "payments": [
       {
         "date": "2026-10-25",
@@ -1790,6 +1790,10 @@
       },
       {
         "date": "2026-11-23",
+        "amount": 2000
+      },
+      {
+        "date": "2026-11-29",
         "amount": 2000
       }
     ],
@@ -1834,9 +1838,9 @@
         "week": 5,
         "amount": 2000,
         "dueDate": "2026-11-02",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": true,
+        "receivedDate": "2026-11-29",
+        "receivedAmount": 2000
       },
       {
         "week": 6,
