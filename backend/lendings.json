@@ -1889,10 +1889,14 @@
     "interestAmount": 1500,
     "type": "weekly",
     "notes": "Given to nivetha for Karthi",
-    "received": 1000,
+    "received": 2000,
     "payments": [
       {
         "date": "2026-12-02",
+        "amount": 1000
+      },
+      {
+        "date": "2026-12-06",
         "amount": 1000
       }
     ],
@@ -1913,9 +1917,9 @@
         "week": 2,
         "amount": 1000,
         "dueDate": "2026-11-20",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": true,
+        "receivedDate": "2026-12-06",
+        "receivedAmount": 1000
       },
       {
         "week": 3,
