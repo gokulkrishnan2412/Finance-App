@@ -649,7 +649,7 @@
     "interestAmount": 4500,
     "type": "daily",
     "notes": "",
-    "received": 15600,
+    "received": 15900,
     "payments": [
       {
         "date": "2026-09-06",
@@ -829,6 +829,10 @@
       },
       {
         "date": "2026-12-05",
+        "amount": 300
+      },
+      {
+        "date": "2026-12-07",
         "amount": 300
       }
     ],
@@ -1257,7 +1261,9 @@
         "day": 53,
         "amount": 300,
         "dueDate": "2026-10-27",
-        "received": false
+        "received": true,
+        "receivedDate": "2026-12-07",
+        "receivedAmount": 300
       },
       {
         "day": 54,
