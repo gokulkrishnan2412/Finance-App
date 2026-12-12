@@ -1987,8 +1987,13 @@
     "interestAmount": 18500,
     "type": "weekly",
     "notes": "Previously got 17000 and returned 6000, so added from that too 30000-14000-4500=11500",
-    "received": 0,
-    "payments": [],
+    "received": 3000,
+    "payments": [
+      {
+        "date": "2026-12-08",
+        "amount": 3000
+      }
+    ],
     "status": "active",
     "createdAt": "2026-11-25T07:06:15.994Z",
     "duration": 10,
@@ -1998,9 +2003,9 @@
         "week": 1,
         "amount": 3000,
         "dueDate": "2026-11-23",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": true,
+        "receivedDate": "2026-12-08",
+        "receivedAmount": 3000
       },
       {
         "week": 2,
