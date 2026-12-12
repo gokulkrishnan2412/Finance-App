@@ -649,7 +649,7 @@
     "interestAmount": 4500,
     "type": "daily",
     "notes": "",
-    "received": 15000,
+    "received": 14701,
     "payments": [
       {
         "date": "2026-09-06",
@@ -821,7 +821,7 @@
       },
       {
         "date": "2026-12-02",
-        "amount": 300
+        "amount": 1
       }
     ],
     "status": "active",
@@ -1225,409 +1225,308 @@
         "day": 50,
         "amount": 300,
         "dueDate": "2026-10-24",
-        "received": true,
-        "receivedDate": "2026-12-02",
-        "receivedAmount": 300
+        "received": false,
+        "receivedAmount": 1
       },
       {
         "day": 51,
         "amount": 300,
         "dueDate": "2026-10-25",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 52,
         "amount": 300,
         "dueDate": "2026-10-26",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 53,
         "amount": 300,
         "dueDate": "2026-10-27",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 54,
         "amount": 300,
         "dueDate": "2026-10-28",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 55,
         "amount": 300,
         "dueDate": "2026-10-29",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 56,
         "amount": 300,
         "dueDate": "2026-10-30",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 57,
         "amount": 300,
         "dueDate": "2026-10-31",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 58,
         "amount": 300,
         "dueDate": "2026-11-01",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 59,
         "amount": 300,
         "dueDate": "2026-11-02",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 60,
         "amount": 300,
         "dueDate": "2026-11-03",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 61,
         "amount": 300,
         "dueDate": "2026-11-04",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 62,
         "amount": 300,
         "dueDate": "2026-11-05",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 63,
         "amount": 300,
         "dueDate": "2026-11-06",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 64,
         "amount": 300,
         "dueDate": "2026-11-07",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 65,
         "amount": 300,
         "dueDate": "2026-11-08",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 66,
         "amount": 300,
         "dueDate": "2026-11-09",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 67,
         "amount": 300,
         "dueDate": "2026-11-10",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 68,
         "amount": 300,
         "dueDate": "2026-11-11",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 69,
         "amount": 300,
         "dueDate": "2026-11-12",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 70,
         "amount": 300,
         "dueDate": "2026-11-13",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 71,
         "amount": 300,
         "dueDate": "2026-11-14",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 72,
         "amount": 300,
         "dueDate": "2026-11-15",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 73,
         "amount": 300,
         "dueDate": "2026-11-16",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 74,
         "amount": 300,
         "dueDate": "2026-11-17",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 75,
         "amount": 300,
         "dueDate": "2026-11-18",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 76,
         "amount": 300,
         "dueDate": "2026-11-19",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 77,
         "amount": 300,
         "dueDate": "2026-11-20",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 78,
         "amount": 300,
         "dueDate": "2026-11-21",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 79,
         "amount": 300,
         "dueDate": "2026-11-22",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 80,
         "amount": 300,
         "dueDate": "2026-11-23",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 81,
         "amount": 300,
         "dueDate": "2026-11-24",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 82,
         "amount": 300,
         "dueDate": "2026-11-25",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 83,
         "amount": 300,
         "dueDate": "2026-11-26",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 84,
         "amount": 300,
         "dueDate": "2026-11-27",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 85,
         "amount": 300,
         "dueDate": "2026-11-28",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 86,
         "amount": 300,
         "dueDate": "2026-11-29",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 87,
         "amount": 300,
         "dueDate": "2026-11-30",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 88,
         "amount": 300,
         "dueDate": "2026-12-01",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 89,
         "amount": 300,
         "dueDate": "2026-12-02",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 90,
         "amount": 300,
         "dueDate": "2026-12-03",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 91,
         "amount": 300,
         "dueDate": "2026-12-04",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 92,
         "amount": 300,
         "dueDate": "2026-12-05",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 93,
         "amount": 300,
         "dueDate": "2026-12-06",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 94,
         "amount": 300,
         "dueDate": "2026-12-07",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 95,
         "amount": 300,
         "dueDate": "2026-12-08",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 96,
         "amount": 300,
         "dueDate": "2026-12-09",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 97,
         "amount": 300,
         "dueDate": "2026-12-10",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 98,
         "amount": 300,
         "dueDate": "2026-12-11",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 99,
         "amount": 300,
         "dueDate": "2026-12-12",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       },
       {
         "day": 100,
         "amount": 300,
         "dueDate": "2026-12-13",
-        "received": false,
-        "receivedDate": null,
-        "receivedAmount": 0
+        "received": false
       }
     ]
   },
